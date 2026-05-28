@@ -7,7 +7,7 @@
 
 body {
     background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-    url('https://wallpapercave.com/wp/wp5128415.jpg');
+    url('aesthetic-dreamy-background-purple-cloudy-sky-vector-glitter-design.zip');
 
     background-size: cover;
     background-position: center;
@@ -24,7 +24,7 @@ header {
 }
 
 header h1 {
-    color: crimson;
+    color: rgb(239, 238, 238);
     margin-bottom: 10px;
 }
 
@@ -41,7 +41,7 @@ nav ul li a {
     text-decoration: none;
     color: white;
     padding: 10px 15px;
-    border: 2px solid crimson;
+    border: 2px solid rgb(255, 255, 255);
     border-radius: 5px;
     transition: 0.3s;
 }
